@@ -74,11 +74,9 @@ export default function FruitGame() {
 
             if (isCatch){
                  newScore += 1;
-                 newScore=newScore/2;
             }
             if (isMiss) {
                 newMiss += 1;
-                newMiss=newMiss/2;
             }
 
             return { ...f, y: newY, rotation: f.rotation + 3 };
